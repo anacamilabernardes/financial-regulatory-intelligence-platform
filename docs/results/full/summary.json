@@ -1,0 +1,12 @@
+{
+  "profile": "full",
+  "seed": 20261218,
+  "valid_transactions": 10000000,
+  "exceptions": {
+    "unknown_account": 48,
+    "duplicate": 48
+  },
+  "bank_months": 2400,
+  "flagged_reports": 16,
+  "absolute_gap_cents": 200000
+}

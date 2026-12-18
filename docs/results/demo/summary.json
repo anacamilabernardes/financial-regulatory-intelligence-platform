@@ -1,0 +1,12 @@
+{
+  "profile": "demo",
+  "seed": 20261218,
+  "valid_transactions": 100000,
+  "exceptions": {
+    "unknown_account": 48,
+    "duplicate": 48
+  },
+  "bank_months": 240,
+  "flagged_reports": 16,
+  "absolute_gap_cents": 200000
+}

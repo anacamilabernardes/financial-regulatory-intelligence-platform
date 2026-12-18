@@ -1,0 +1,13 @@
+.venv/
+.env*
+__pycache__/
+*.pyc
+*.duckdb*
+build/
+data/
+frip_full/
+*.zip
+*.pem
+.terraform/
+*.tfstate*
+.DS_Store

@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "profile": "demo",
+  "seed": 20261218,
+  "currency": "USD",
+  "valid_transactions": 100000,
+  "banks": 5,
+  "customers": 1000,
+  "accounts": 1500,
+  "loans": 2000,
+  "files": {
+    "banks.parquet": {
+      "rows": 5,
+      "sha256": "8dcfac807c0b4e6cac101164042adc6b4a90774d193e51bcdd6875f3db525236"
+    },
+    "customers.parquet": {
+      "rows": 1000,
+      "sha256": "da32c050c9968a35fdfc91c218b09dcce50cc5477025c1df22a6047cc984090b"
+    },
+    "accounts.parquet": {
+      "rows": 1500,
+      "sha256": "a51d64efa83d4f1e17355089d218140ef39476cd32af5f2a0c8474f2ae2d5999"
+    },
+    "loans.parquet": {
+      "rows": 2000,
+      "sha256": "65347ac280d9556333826e1f67a9f9c84716e472c99136550cc0c5d40d855cfa"
+    },
+    "transactions/month=2022-01/part.parquet": {
+      "rows": 2086,
+      "sha256": "7dd9f325bfcb14e49d8695aa3aae66055f14eb3cab75a405e1eb5949f26caa30"
+    },
+    "transactions/month=2022-02/part.parquet": {
+      "rows": 2086,
+      "sha256": "1f1af8495967d14d2583b68aa65a2b5887ab9cabf69200b6f94a2c0e1b1acbec"
+    },
+    "transactions/month=2022-03/part.parquet": {
+      "rows": 2086,
+      "sha256": "c143d35354e3d8c8ba1bbb476ebc41e7adf18508bd61c9da29f14d261cb92c60"
+    },
+    "transactions/month=2022-04/part.parquet": {
+      "rows": 2086,
+      "sha256": "e2e3ae46f450fd285bfbabd59b9de2a5d23cd981339136b4cfcb3c28a8db6e10"
+    },
+    "transactions/month=2022-05/part.parquet": {
+      "rows": 2086,
+      "sha256": "4785bbd978e7e86d8b3d619408ca989612e07748523138ebb53f5220609135a0"
+    },
+    "transactions/month=2022-06/part.parquet": {
+      "rows": 2086,
+      "sha256": "4f88e1dbf830d98fe2cab0d17923ffa78736b042d233dfdd3d2c5ba18495cc50"
+    },
+    "transactions/month=2022-07/part.parquet": {
+      "rows": 2086,
+      "sha256": "86f1aa951d72f6f40264890b9f7670ff64cac2a66059e61faf6659f9c8f64a31"
+    },
+    "transactions/month=2022-08/part.parquet": {
+      "rows": 2086,
+      "sha256": "f0de8ff750203ec6eecbc9673b6239f749d51df5aa79fcb6fc11e275a3191fc5"
+    },
+    "transactions/month=2022-09/part.parquet": {
+      "rows": 2086,
+      "sha256": "fa9eb1ce930f01c9728ae5705a0178f06b0f8d41618432ca2c475bf1e8b13847"
+    },
+    "transactions/month=2022-10/part.parquet": {
+      "rows": 2086,
+      "sha256": "e4f49c40197d003314795ed50591cf7695ff4bbb2174efb611efd8a54c4485c6"
+    },
+    "transactions/month=2022-11/part.parquet": {
+      "rows": 2086,
+      "sha256": "7ca46de27cb0f7f27deed4c3d838c07e88c37e8fc645758af2efbc689ec07824"
+    },
+    "transactions/month=2022-12/part.parquet": {
+      "rows": 2086,
+      "sha256": "2946f34edc05f659474fb3d0c24032fa3b0a8250e84a1fc377cacffbd2c164fd"
+    },
+    "transactions/month=2023-01/part.parquet": {
+      "rows": 2086,
+      "sha256": "f5920b78f17c7cd71c6a23e875e19ec877e83bf13f05c789f92852fffd5f3743"
+    },
+    "transactions/month=2023-02/part.parquet": {
+      "rows": 2086,
+      "sha256": "a7120db4e941309beefdb65d6abeed1a2e17a6c31e8fcc84c68be1250a1aec41"
+    },
+    "transactions/month=2023-03/part.parquet": {
+      "rows": 2086,
+      "sha256": "f30bfd34a4551f86eec001c411f994c636ede399c12343fc08679714847463d5"
+    },
+    "transactions/month=2023-04/part.parquet": {
+      "rows": 2086,
+      "sha256": "854e9502a2349d819e516925b7ab44d6b78eb9e695e5134e56b2bac1a103b9d9"
+    },
+    "transactions/month=2023-05/part.parquet": {
+      "rows": 2085,
+      "sha256": "f06b17c63ae471c058f18628077a017a8362da066946c1f4c772e2a4f1c126f3"
+    },
+    "transactions/month=2023-06/part.parquet": {
+      "rows": 2085,
+      "sha256": "7313a017b0feb722d51243d92aa1782f6c3071e8064f6d1ffe4c7305fca33a0e"
+    },
+    "transactions/month=2023-07/part.parquet": {
+      "rows": 2085,
+      "sha256": "1393f3906c4b89425912a363992f7bc2d51ea2340e2db4e6d065a6a6cfd946cc"
+    },
+    "transactions/month=2023-08/part.parquet": {
+      "rows": 2085,
+      "sha256": "ca43e57e128c57b36ab26282ce970d72ec909dff194bbec07e325e4897e10e36"
+    },
+    "transactions/month=2023-09/part.parquet": {
+      "rows": 2085,
+      "sha256": "0458a59ad658ec8cf04d25d0d79bf3357338d0791b94b84afb7daabb64a06023"
+    },
+    "transactions/month=2023-10/part.parquet": {
+      "rows": 2085,
+      "sha256": "306bfe9aad5f809ba713bd2d382045513b435c85f3d47eae1e58a76505cc16ce"
+    },
+    "transactions/month=2023-11/part.parquet": {
+      "rows": 2085,
+      "sha256": "d853d46ab718ee0467bbe04bdd1fcb1b7696710aec238359c2017daf92d0417b"
+    },
+    "transactions/month=2023-12/part.parquet": {
+      "rows": 2085,
+      "sha256": "4a615725c27ccd2efdadb31ba429c516470d39f040fc50591e5a65263346ade4"
+    },
+    "transactions/month=2024-01/part.parquet": {
+      "rows": 2085,
+      "sha256": "35c14f39978035030316c1114bed035a461a91c1b524e834cf0a7a90d2288e02"
+    },
+    "transactions/month=2024-02/part.parquet": {
+      "rows": 2085,
+      "sha256": "19640bada876e088ee553cfa54493b14d375812a59a060486665b6b854b26336"
+    },
+    "transactions/month=2024-03/part.parquet": {
+      "rows": 2085,
+      "sha256": "d6e84cd3792abe047b5306cfedbe3ebfb7b58fbb346657d533d2a33728046446"
+    },
+    "transactions/month=2024-04/part.parquet": {
+      "rows": 2085,
+      "sha256": "890f508ba086eee9d254e23de35d14aa2aa28e8f3c37a830b93d4c65d5736704"
+    },
+    "transactions/month=2024-05/part.parquet": {
+      "rows": 2085,
+      "sha256": "043e0b338d46170949e7f96e47e6be45819df347a213e5e91c6f154efcb8af46"
+    },
+    "transactions/month=2024-06/part.parquet": {
+      "rows": 2085,
+      "sha256": "7c60fddc89e5320b921bbfedcc728430192ae0af3eadea9c90024e0a1788a19d"
+    },
+    "transactions/month=2024-07/part.parquet": {
+      "rows": 2085,
+      "sha256": "aa6de7b8ecd090d03d50a88826d8d4720ddfabc87c2b70e19954d072cac3bf96"
+    },
+    "transactions/month=2024-08/part.parquet": {
+      "rows": 2085,
+      "sha256": "86b22d5dcfeb84e105f266b5da5ad37f03338d85713b74d25a8f07e3c2043d4f"
+    },
+    "transactions/month=2024-09/part.parquet": {
+      "rows": 2085,
+      "sha256": "a90d986e2355c6e927c6063d1a9c98969474ef142f12000e7f073ab01fa7c511"
+    },
+    "transactions/month=2024-10/part.parquet": {
+      "rows": 2085,
+      "sha256": "efd43c5535e62cf6f9de9b2ca132dc892b571128480c7e7d7a93c7d9b2a769dd"
+    },
+    "transactions/month=2024-11/part.parquet": {
+      "rows": 2085,
+      "sha256": "b64b690c42e7179e4c173bd85c643e9dd0c5eea3f4fb169c4b845ea866489388"
+    },
+    "transactions/month=2024-12/part.parquet": {
+      "rows": 2085,
+      "sha256": "97ca4342a5ef79a7bef9743c48ea5aa16b16d547c3782fdd0eb023497503fd89"
+    },
+    "transactions/month=2025-01/part.parquet": {
+      "rows": 2085,
+      "sha256": "0882579a5d973edda46566ca966a41973cb96e317ce6afb1aa6b904c9a5b010f"
+    },
+    "transactions/month=2025-02/part.parquet": {
+      "rows": 2085,
+      "sha256": "5079d214813e87135fde774fbf43a346d69310662339951656f8a2cc4b322145"
+    },
+    "transactions/month=2025-03/part.parquet": {
+      "rows": 2085,
+      "sha256": "c81907fcffac8b134438952b304ec37532a3a1e673cb04308b0e06402e2eda5b"
+    },
+    "transactions/month=2025-04/part.parquet": {
+      "rows": 2085,
+      "sha256": "c5b3231e7860a519aa6abd48c1c34f5e86f0367ac65d05df3db11d3f76f6e6af"
+    },
+    "transactions/month=2025-05/part.parquet": {
+      "rows": 2085,
+      "sha256": "e5f974d2a4daf9dcc7e9ab0c310bb90e6cba21515d52c62ba3cb607a4743d6a5"
+    },
+    "transactions/month=2025-06/part.parquet": {
+      "rows": 2085,
+      "sha256": "adbe9bf1738e38da9d77babcdd5e5fd7c72e364de732d138b5ac3da465efb28f"
+    },
+    "transactions/month=2025-07/part.parquet": {
+      "rows": 2085,
+      "sha256": "786e75a679eeaac5a8124173b19f10d1a24f6d7b33f00121fba3cb2f05fcb441"
+    },
+    "transactions/month=2025-08/part.parquet": {
+      "rows": 2085,
+      "sha256": "022b83b9b5cc1373f7107b62210f2a4ce9adcd0b4caf13cb5adcf8396b383498"
+    },
+    "transactions/month=2025-09/part.parquet": {
+      "rows": 2085,
+      "sha256": "c27ae370c83da38eeb544a02c1df87372cc4ad340492f54e6e0fdc54ac3ae6e6"
+    },
+    "transactions/month=2025-10/part.parquet": {
+      "rows": 2085,
+      "sha256": "728cf8b57937d7769a3dcd8626fa03cfecd94a94d97fc7214eff6ccdf0de7db3"
+    },
+    "transactions/month=2025-11/part.parquet": {
+      "rows": 2085,
+      "sha256": "c5ef7975af532e4987b2990a22f8cb7f2603e09826e6a5b92712ed2a4bfa8016"
+    },
+    "transactions/month=2025-12/part.parquet": {
+      "rows": 2085,
+      "sha256": "ae61586e02de30d9e090cbfe5eae30de1a84a47d6664ed37211e8f05844773a1"
+    },
+    "reports.parquet": {
+      "rows": 240,
+      "sha256": "6ba1580c004280da4f1623552f3fedb1944eb966e07ab0b3f51f1b3e7ded8095"
+    },
+    "evaluation/scenarios.parquet": {
+      "rows": 384,
+      "sha256": "0bc89ebf7edc4d1eb335bff00cdc177eb977b3745017fe4b11df1b5e9d183993"
+    },
+    "evaluation/discrepancies.parquet": {
+      "rows": 16,
+      "sha256": "7a61915a964f58cec491828ef3183fbce277180f6e08aaede0eb6b9a10e5575d"
+    }
+  }
+}

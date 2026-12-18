@@ -1,0 +1,20 @@
+[
+  {
+    "year": 2024,
+    "events": 2499996,
+    "planted": 9984,
+    "alerts": 17226,
+    "hits": 7380,
+    "precision": 0.42842,
+    "recall": 0.73918
+  },
+  {
+    "year": 2025,
+    "events": 2499996,
+    "planted": 9984,
+    "alerts": 17408,
+    "hits": 7437,
+    "precision": 0.42722,
+    "recall": 0.74489
+  }
+]
